@@ -1,0 +1,6 @@
+{
+  "name": "BMW M5 F90 Exterior Showcase",
+  "description": "Photorealistic interactive 3D exterior model of the BMW M5 Competition (F90) featuring Frozen Silver satin paint, carbon-fiber roof, Style 789M Y-spoke forged wheels, carbon-ceramic brakes, and studio lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
